@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACCEDIENDO A EL DISPOSITIVO... </title>
+  <style>
+    body {
+      background: black;
+      color: #00ff66;
+      font-family: "Courier New", monospace;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+    @keyframes glitch {
+      0% { text-shadow: 2px 0 red, -2px 0 blue; }
+      50% { text-shadow: -2px 0 red, 2px 0 blue; }
+      100% { text-shadow: 2px 0 red, -2px 0 blue; }
+    }
+    h1 {
+      font-size: 28px;
+      text-align: center;
+      margin-top: 30px;
+      animation: glitch 0.8s infinite;
+    }
+    .terminal {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(0, 255, 70, 0.07);
+      border: 1px solid #00ff66;
+      border-radius: 8px;
+      box-shadow: 0 0 30px #00ff66;
+      font-size: 20px;
+      height: 50vh;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .link-sec {
+      text-align: center;
+      margin-top: 20px;
+    }
+    a {
+      color: #00ff66;
+      text-decoration: none;
+      font-size: 22px;
+    }
+  </style>
+</head>
+<body>
+  <h1>⚠ COPIANDO INFORMACION ⚠ — 
+                ACCESO NO AUTORIZADO 
+☠☠☠☠☠☠☠☠☠☠☠☠☠☠☠☠☠☠ ⚠</h1>
+  <div class="terminal" id="terminalBox"></div>
+  <div class="link-sec">
+    <a href="inf-sim.html" style="text-decoration: none; color: white;">
+      <div style="background-color:                                                                           
+        <h2 style="color: white;">                                                              ALERTA DE SEGURIDAD</h2>
+        <p>Tu dispositivo ha sido comprometido. Un acceso no autorizado ha sido detectado en tu sistema.</p>
+        <ul style="color: white;">
+          <li>Acceso a archivos y datos personales</li>
+          <li>Instalación de malware y software espía</li>
+          <li>Modificación de configuraciones de seguridad</li>
+        </ul>
+        <p>RECOMENDACIONES:</p>
+        <ul style="color: white;">
+          <li>Cambia tus contraseñas inmediatamente</li>
+          <li>Realiza un escaneo de virus completo</li>
+          <li>Actualiza tu sistema operativo y software</li>
+          <li>No utilices el dispositivo hasta que sea seguro</li>
+        </ul>
+        <p style="color: white;">
+        NO INTENTES REINICIAR O APAGAR EL DISPOSITIVO</p>
+        <p style="color: white;">ESPERA INSTRUCCIONES ADICIONALES</p>
+      </div>
+    </a>
+  </div>
+  <script>
+    const texto = ` =============================== 
+@YahirCastro accedió a tu dispositivo con: • Dispositivo : Oppo A60 accedió a Almacenamiento Interno: 
+⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠⚠
+ ===================================== 
+COPIANDO INFORMACION DEL DISPOSITIVO... CARGANDO MULTIMEDIA... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+Carga completa ⚠ ... 
+TODA LA INFORMACIÓN DEL DISPOSITIVO HA SIDO COPIADA A: ANDROID OPPO A60 DE @YahirCastro 
+
+Te recomiendo ¡No salir de la página! tu dispositivo podría perder información⚠ 
+===================================== `;
+    let i = 0;
+    function escribir() {
+      if (i < texto.length) {
+        document.getElementById("terminalBox").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(escribir, 25);
+      }
+    }
+    escribir();
+  </script>
+</body>
+</html>
